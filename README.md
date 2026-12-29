@@ -165,13 +165,3 @@
 - ПР8: BI-дашборд в Apache Superset поверх PostgreSQL
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![Superset](https://img.shields.io/badge/Superset-20A6C9?style=flat&logo=apachesuperset&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-# Стандартизация
-
-### [📁 **7sem_Standart** ↗](https://github.com/oggiorgi/MIREA/tree/main/7sem/Standart)
-Стандартизация и сертификация программного обеспечения (часть 1/1) [I.26-27]
-
-- ПР1: анализ и классификация стандартов ИТ
-- ПР2: процессы жизненного цикла и выбор стандартов (ГОСТ Р ИСО/МЭК 12207-2010)
-- ПР3: требования к качеству (ГОСТ Р ИСО/МЭК 9126-93)
-- ПР4: технический паспорт программного продукта и презентация
