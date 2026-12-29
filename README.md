@@ -106,6 +106,7 @@
 
 ![IDEF0](https://img.shields.io/badge/IDEF0-555555?style=flat) ![UML](https://img.shields.io/badge/UML-FABD14?style=flat&logo=uml&logoColor=white) ![ARIS](https://img.shields.io/badge/ARIS-555555?style=flat)
 
+
 ### [📁 **7sem_PPS** ↗](https://github.com/oggiorgi/MIREA/tree/main/7sem/PPS)
 Проектирование программных систем (часть 1/1) [I.26-27]
 
