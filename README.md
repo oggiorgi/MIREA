@@ -2,12 +2,7 @@
 
 **Разделы:** [Мобильная разработка](#mobile) · [Базы данных](#db) · [Проектирование](#design) · [Мониторинг](#monitoring) · [Анализ данных](#data)
 
-| Семестр | Предметы |
-|---|---|
-| 4 | [Мобильные приложения (КР)](4sem/PRMP/Cursa4) · [Проектирование БД](4sem/PBD) |
-| 5 | [Kotlin](5sem/Kotlin) · [Разработка БД](5sem/RBD) · [Требования к ПО](5sem/ORTPC) |
-| 6 | [Клиент-серверные приложения](6sem/kotlin) · [Курсовая MuseFlow](6sem/coursework_kotlin) · [Распределённые СУБД](6sem/RSUBD) |
-| 7 | [Flutter](7sem/flutter) · [Проектирование систем](7sem/PPS) · [Микросервисы](7sem/MicroArh) · [Мониторинг](7sem/opfpc) · [Сопровождение](7sem/CPC) · [Большие данные](7sem/bd) |
+<a id="mobile"></a>
 
 # Мобильная разработка <img src="https://cdn.simpleicons.org/android/3DDC84" alt="Android" height="30"/> <img src="https://cdn.simpleicons.org/kotlin/7F52FF" alt="Kotlin" height="30"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" height="30"/> <img src="https://cdn.simpleicons.org/flutter/02569B" alt="Flutter" height="30"/> <img src="https://cdn.simpleicons.org/gradle/02303A" alt="Gradle" height="30"/>
 
@@ -64,6 +59,8 @@
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) ![BLoC](https://img.shields.io/badge/BLoC-13B9FD?style=flat) ![Drift](https://img.shields.io/badge/Drift-444444?style=flat)
 
+<a id="db"></a>
+
 # Работа с базами данных <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" alt="PostgreSQL" width="30"/> ![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat&logo=apachecassandra&logoColor=white)
 
 ### [📁 **4sem_PBD** ↗](https://github.com/oggiorgi/MIREA/tree/main/4sem/PBD)
@@ -100,6 +97,8 @@
 - ПР5: задержки записи и чтения
 
 ![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat&logo=apachecassandra&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+<a id="design"></a>
 
 # Проектирование и архитектура
 
@@ -144,6 +143,8 @@
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![Jaeger](https://img.shields.io/badge/Jaeger-66CFE3?style=flat&logo=jaeger&logoColor=white)
 
+<a id="monitoring"></a>
+
 # Мониторинг и сопровождение
 
 ### [📁 **7sem_opfpc** ↗](https://github.com/oggiorgi/MIREA/tree/main/7sem/opfpc)
@@ -166,6 +167,8 @@
 - ПР7: Git и GitHub
 
 ![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+<a id="data"></a>
 
 # Анализ данных
 
