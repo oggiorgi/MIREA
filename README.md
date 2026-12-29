@@ -106,14 +106,6 @@
 
 ![IDEF0](https://img.shields.io/badge/IDEF0-555555?style=flat) ![UML](https://img.shields.io/badge/UML-FABD14?style=flat&logo=uml&logoColor=white) ![ARIS](https://img.shields.io/badge/ARIS-555555?style=flat)
 
-### [📁 **6sem_SIPI** ↗](https://github.com/oggiorgi/MIREA/tree/main/6sem/sipi)
-Системная и программная инженерия [II.25-26]
-
-- ПР9–10: организация разработки и документация (командная работа)
-- Веб-приложение для учёта личных расходов
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-
 ### [📁 **7sem_PPS** ↗](https://github.com/oggiorgi/MIREA/tree/main/7sem/PPS)
 Проектирование программных систем (часть 1/1) [I.26-27]
 
